@@ -1,0 +1,8 @@
+gymnasium
+numpy
+pandas
+torch
+tqdm
+wandb
+matplotlib
+argparse
